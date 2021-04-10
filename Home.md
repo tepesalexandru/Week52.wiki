@@ -1,1 +1,1 @@
-Welcome to the Week52 wiki page!
+Welcome to the Week52 web app wiki page!
